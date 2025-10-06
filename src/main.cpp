@@ -7,7 +7,7 @@ int main() {
     const std::string HOST = "0.0.0.0";
     const uint16_t PORT1_A = 6060; // camera 1 left-half
     const uint16_t PORT1_B = 6070; // camera 1 right-half
-    const uint16_t PORT2_A = 6050; // camera 2 left-half
+    const uint16_t PORT2_A = 6050; // lidar
     // const uint16_t PORT2_B = 6100; // camera 2 right-half
     const uint16_t CTRL_PORT = 6080;
 
